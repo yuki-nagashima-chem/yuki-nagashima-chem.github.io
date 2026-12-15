@@ -1,0 +1,14 @@
+﻿Image ID,Page,Purpose,File path,Status,Notes
+IMG_001,Home / CV,Profile photograph,images/profile/IMG_001.jpg,Awaiting image,Portrait photo
+IMG_101,Research,Main-group element photochemistry,images/research/IMG_101.png,Provided,Displayed in a fixed-height frame using object-fit: contain
+IMG_102,Research,Long-wavelength photochemistry,images/research/IMG_102.png,Provided,Displayed in a fixed-height frame using object-fit: contain
+IMG_103,Research,Metal catalysis / computational chemistry,images/research/IMG_103.png,Provided,Displayed in a fixed-height frame using object-fit: contain
+IMG_104,Research,Medicinal chemistry / drug design,images/research/IMG_104.png,Provided,Displayed in a fixed-height frame using object-fit: contain
+IMG_301,Gallery,Publication cover art,images/gallery/IMG_301.jpg,Awaiting image,
+IMG_302,Gallery,Publication cover art,images/gallery/IMG_302.jpg,Awaiting image,
+IMG_303,Gallery,Publication cover art,images/gallery/IMG_303.jpg,Awaiting image,
+IMG_304,Gallery,Publication cover art,images/gallery/IMG_304.jpg,Awaiting image,
+IMG_305,Gallery,Publication cover art,images/gallery/IMG_305.jpg,Awaiting image,
+IMG_306,Gallery,Publication cover art,images/gallery/IMG_306.jpg,Awaiting image,
+IMG_307,Gallery,Publication cover art,images/gallery/IMG_307.jpg,Awaiting image,
+IMG_308,Gallery,Publication cover art,images/gallery/IMG_308.jpg,Awaiting image,
