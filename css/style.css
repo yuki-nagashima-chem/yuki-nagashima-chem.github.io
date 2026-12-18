@@ -675,3 +675,51 @@ main > .section .section-head .eyebrow,
         grid-column: 1;
     }
 }
+
+
+/* Publications: year category headings */
+.publications-page .paper-list > h2.publication-year {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--cyan);
+    margin: 40px 0 20px;
+}
+
+.publications-page .paper-list > h2.publication-year:first-child {
+    margin-top: 0;
+}
+
+.publications-page .publication-year::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: #38536b;
+}
+
+.publications-page .paper-list {
+    border-top: 0;
+}
+																																																																																																																																																										/* Unified heading typography */
+
+/* Interior page titles */
+.cv-banner h1 {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+}
+
+/* HOME section headings */
+.intro-band .eyebrow,
+main > .section .section-head .eyebrow,
+.publication-band .section-head .eyebrow {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+}
+																																																																																																																																																										
+																																																																																																																																																										
+																																																																																																																																																										
+																																																																																																																																																										
+																																																																																																																																																										
