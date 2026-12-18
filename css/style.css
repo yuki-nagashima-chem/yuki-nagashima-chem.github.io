@@ -678,7 +678,7 @@ main > .section .section-head .eyebrow,
 
 
 /* Publications: year category headings */
-.publications-page .paper-list > h2.publication-year {
+.publications-page .publication-year {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -689,7 +689,7 @@ main > .section .section-head .eyebrow,
     margin: 40px 0 20px;
 }
 
-.publications-page .paper-list > h2.publication-year:first-child {
+.publications-page .publication-year:first-child {
     margin-top: 0;
 }
 
@@ -703,7 +703,7 @@ main > .section .section-head .eyebrow,
 .publications-page .paper-list {
     border-top: 0;
 }
-																																																																																																																																																										/* Unified heading typography */
+/* Unified heading typography */
 
 /* Interior page titles */
 .cv-banner h1 {
@@ -719,7 +719,53 @@ main > .section .section-head .eyebrow,
     font-weight: 800;
 }
 																																																																																																																																																										
+/* Publications: graphical abstract frames */
+
+.publications-page .paper-image.has-image {
+    background-color: #263c52;
+    padding: 10px;
+    border: 1px solid #38536b;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.publications-page .paper-image img {
+    filter: brightness(0.92);
+    transition: filter 0.25s ease;
+}
+
+.publications-page .paper-image:hover img {
+    filter: brightness(1);
+																																																																																																																																																										}				
 																																																																																																																																																										
-																																																																																																																																																										
-																																																																																																																																																										
+/* HOME background decorations */
+
+/* About: honeycomb pattern */
+main > .intro-band {
+    background-image: linear-gradient(90deg, var(--bg2), transparent 85%),
+                      url('../images/hero/home-honeycomb.svg');
+    background-repeat: no-repeat, repeat;
+    background-size: 100% 100%, 144px 83.1384px;
+}
+
+/* Selected Works: PES wireframe */
+main > .publication-band {
+    background-image: url('../images/hero/home-pes.svg');
+    background-repeat: repeat-y;
+    background-position: right top;
+    background-size: min(100%, 780px) auto;
+}
+
+/* Mobile display */
+@media (max-width: 560px) {
+    main > .intro-band {
+        background-image: linear-gradient(rgba(11,29,51,.45), rgba(11,29,51,.45)),
+                          url('../images/hero/home-honeycomb.svg');
+    }
+
+    main > .publication-band {
+        background-image: linear-gradient(rgba(10,27,46,.45), rgba(10,27,46,.45)),
+                          url('../images/hero/home-pes.svg');
+    }
+}
 																																																																																																																																																										
